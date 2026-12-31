@@ -217,6 +217,7 @@ copy ..\..\SImgProc\SImgProc.lib ..\..\SImageViewer</Command>
     <ClCompile Include="Camera.cpp" />
     <ClCompile Include="CommonFunction.cpp" />
     <ClCompile Include="Filter.cpp" />
+    <ClCompile Include="FindPyramid.cpp" />
     <ClCompile Include="ImgProc.cpp" />
     <ClCompile Include="ImgRGB.cpp" />
     <ClCompile Include="Object.cpp" />
